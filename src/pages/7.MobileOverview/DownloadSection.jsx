@@ -47,7 +47,9 @@ export default function DownloadSection() {
               <span className="text-(--zurich-blue-500)">Mobile Overview</span>
             </h2>
             <p className="text-lg text-(--color-text-secondary) font-body leading-relaxed mb-8">
-              Download the detailed Smart Fisher Technologies brochure to understand our full suite of maritime surveillance solutions, data governance protocols, and implementation strategies.
+              Download the detailed Smart Fisher Technologies brochure to
+              understand our full suite of maritime surveillance solutions, data
+              governance protocols, and implementation strategies.
             </p>
             <div className="flex flex-col sm:flex-row items-center gap-4 justify-center lg:justify-start">
               <button
@@ -55,10 +57,13 @@ export default function DownloadSection() {
                 className="w-full sm:w-auto bg-(--zurich-blue-500) text-white px-8 py-3.5 rounded-full font-bold text-sm tracking-wide shadow-lg hover:shadow-2xl hover:-translate-y-1 transition-all duration-300 flex items-center justify-center gap-2 cursor-pointer active:scale-95 border-none"
               >
                 Download Brochure
-                <Download size={18} className="group-hover:translate-y-0.5 transition-transform" />
+                <Download
+                  size={18}
+                  className="group-hover:translate-y-0.5 transition-transform"
+                />
               </button>
-              <button 
-                onClick={() => navigate('/')}
+              <button
+                onClick={() => navigate("/")}
                 className="w-full sm:w-auto bg-white dark:bg-gray-900 text-gray-900 dark:text-white border border-gray-200 dark:border-gray-800 px-8 py-3.5 rounded-full font-bold text-sm tracking-wide shadow-lg hover:shadow-2xl hover:-translate-y-1 transition-all duration-300 flex items-center justify-center gap-2 cursor-pointer active:scale-95"
               >
                 Visit Platform
@@ -85,7 +90,7 @@ export default function DownloadSection() {
                 Format: PDF (4.2 MB)
               </p>
               <div className="h-1 w-full bg-gray-200 dark:bg-gray-800 overflow-hidden">
-                <motion.div 
+                <motion.div
                   initial={{ width: 0 }}
                   whileInView={{ width: "100%" }}
                   transition={{ duration: 1.5, ease: "easeInOut" }}

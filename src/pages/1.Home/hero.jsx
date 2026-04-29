@@ -16,17 +16,6 @@ export default function Hero() {
       transition={{ duration: 0.6, ease: "easeOut" }}
       className="scroll-mt-24 relative pt-16 pb-16 lg:pt-24 lg:pb-24 overflow-hidden bg-(--sectionBgA)"
     >
-      {/* Water Wave Subtle Texture */}
-      <div className="absolute inset-0 pointer-events-none z-0 overflow-hidden">
-        <img
-          src="https://ik.imagekit.io/sbgenu6wj/Smart-fisher-tech/water-wave.jpg?updatedAt=1776799594896"
-          alt=""
-          className="w-full h-full object-cover mix-blend-luminosity opacity-[0.04] dark:opacity-[0.07]"
-        />
-        {/* Fade to background color so it perfectly blends into the next section */}
-        <div className="absolute inset-0 bg-gradient-to-b from-transparent via-(--sectionBgA)/50 to-(--sectionBgA)" />
-      </div>
-
       {/* Dynamic Background Glows */}
       <div className="absolute -top-24 -right-24 w-80 h-80 rounded-full bg-blue-500/10 blur-3xl pointer-events-none z-0" />
       <div className="absolute -bottom-24 -left-24 w-72 h-72 rounded-full bg-emerald-500/10 blur-3xl pointer-events-none z-0" />
